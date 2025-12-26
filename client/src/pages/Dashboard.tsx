@@ -4,6 +4,7 @@ import { useSites } from "@/hooks/use-sites";
 import { Layout } from "@/components/layout-sidebar";
 import { StatusBadge } from "@/components/status-badge";
 import { MapView } from "@/components/map-view";
+import { cn } from "@/lib/utils";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Plane, Activity, MapPin, Battery, AlertCircle } from "lucide-react";
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, Cell } from "recharts";
